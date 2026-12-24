@@ -6,14 +6,17 @@ KIT jointly segments a target lesion and the visible needle in pre-puncture ultr
 
 ## Choose a checkpoint
 
-Both downloads contain complete, fine-tuned or supervised **video segmentation models**. Choose one folder for inference. The separate pretraining stages only apply when training a new model.
+We provide two trained KIT models for joint lesion and needle segmentation in ultrasound videos.
 
-| Weight archive | Trainer | Initialization before USGP video training | Best snapshot |
-|---|---|---|---|
-| `KIT-scratch-v1.0.0.zip` | `nnUNetTrainerKIT` | Random throughout the network | Fold 0, epoch 998 |
-| `KIT-pretrained-v1.0.0.zip` | `nnUNetTrainerKITPretrained` | Spatial encoder and decoder from binary image segmentation after masked reconstruction | Fold 0, epoch 960 |
+| Model | Initialization | Params | Checkpoint |
+|:------|:---------------|:------:|:----------:|
+| KIT-Scratch | Random | 17.68M | [Download](https://github.com/yamburker/KIT-nnUNet/releases/download/v1.0.0/KIT-scratch-v1.0.0.zip) |
+| KIT-Pretrained | Ultrasound pretraining | 17.68M | [Download](https://github.com/yamburker/KIT-nnUNet/releases/download/v1.0.0/KIT-pretrained-v1.0.0.zip) |
 
-Each model has **17,678,092 parameters**. The saved snapshots were selected by the moving average of validation foreground pseudo Dice. The public checkpoints include the inference state and configuration. Retain your own full training snapshots if you need to resume optimization.
+Both checkpoints are ready for inference.
+
+Extract the downloaded archive into the repository root
+before running inference.
 
 ## Quick start
 
