@@ -1,0 +1,21 @@
+KIT for joint lesion and needle segmentation in ultrasound videos
+
+The KIT code, documentation, and the two released KIT model weights
+(scratch and pretrained) are licensed under the Apache License, Version 2.0.
+The training datasets and third-party dependencies are not included in this grant.
+
+This product includes portions of nnU-Net v2.7.0 by Fabian Isensee and the
+Helmholtz Imaging Applied Computer Vision Lab.
+Copyright 2019 Division of Medical Image Computing, German Cancer Research
+Center (DKFZ), Heidelberg, Germany.
+Upstream https://github.com/MIC-DKFZ/nnUNet
+Distribution https://pypi.org/project/nnunetv2/2.7.0/
+Upstream source archive SHA-256 cf905de25489a409b3f3f8c0cc07f179cd965dddc092127b67c07d3e03edc401
+The original Apache 2.0 license is preserved in LICENSE-nnUNet.
+This distribution omits unrelated trainer variants, dataset-specific conversion
+examples, benchmarks and upstream tests. Packaging and documentation are
+customized. KIT adds a 2D video network, a needle loss, two trainers, image
+pretraining, video metrics, an inference verifier and tests.
+The prediction entry point uses restricted checkpoint loading for published
+model directories containing model.json.
+The model-folder command accepts -npp 0 -nps 0 for sequential inference.
