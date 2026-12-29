@@ -4,6 +4,16 @@
 
 KIT jointly segments a target lesion and the visible needle in pre-puncture ultrasound video. This repository contains the full Kalman-inspired Temporal (KIT) module, the video U-Net, two nnU-Net trainers, two stages of image pretraining and a video evaluator. It uses the `nnunetv2` namespace and commands from a curated nnU-Net v2.7.0 distribution.
 
+## Video demo
+
+This cervical lymph node example compares the reference masks (left) with KIT’s predictions (right) at 2× speed. The lesion is shown in orange and the visible needle in green.
+
+[![Side-by-side ultrasound video showing the needle approaching a cervical lymph node, with frame-wise Dice scores below.](docs/assets/kit-demo.webp)](https://raw.githubusercontent.com/yamburker/KIT-nnUNet/main/docs/assets/Supplementary_Video_1_Demo_2x.mp4)
+
+[Supplementary Video 1 · Full-resolution MP4](https://raw.githubusercontent.com/yamburker/KIT-nnUNet/main/docs/assets/Supplementary_Video_1_Demo_2x.mp4) · 1080p · 11.5 s · 9.2 MiB
+
+**Display edit.** A false-positive lesion overlay in the upper-left corner of the prediction panel was manually removed for this demo. All Dice scores shown were computed from the unedited predictions over the full image.
+
 ## Choose a checkpoint
 
 We provide two trained KIT models for joint lesion and needle segmentation in ultrasound videos.

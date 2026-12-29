@@ -4,6 +4,16 @@
 
 本仓库基于 nnU-Net v2.7.0，提供 KIT 网络、从头训练和预训练初始化两种 Trainer、两阶段图像预训练代码，以及逐帧和逐视频评估工具。研究场景为穿刺前病灶与可见针体在图像上互不重叠的超声视频。
 
+## 视频演示
+
+这段颈部淋巴结穿刺视频以 2 倍速播放。左侧为人工标注，右侧为 KIT 预测。橙色标示病灶，绿色标示可见针体。
+
+[![颈部淋巴结穿刺超声视频，左右对照展示针体接近病灶的过程，下方显示逐帧 Dice 分数。](docs/assets/kit-demo.webp)](https://raw.githubusercontent.com/yamburker/KIT-nnUNet/main/docs/assets/Supplementary_Video_1_Demo_2x.mp4)
+
+[补充视频 1 · 原分辨率 MP4](https://raw.githubusercontent.com/yamburker/KIT-nnUNet/main/docs/assets/Supplementary_Video_1_Demo_2x.mp4) · 1080p · 11.5 秒 · 9.2 MiB
+
+**演示说明**　为便于展示，人工移除了预测画面左上角的一处病灶假阳性叠加区域。视频中的所有 Dice 分数均使用未经编辑的全图预测结果计算。
+
 ## 选择权重
 
 | 权重压缩包 | 视频训练前的初始化方式 | 训练入口 |
